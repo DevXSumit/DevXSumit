@@ -78,7 +78,7 @@ Build consistently. Write maintainable code. Understand the fundamentals. Never 
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/profile-photo.jpg" width="100%" alt="Sumit Kalaskar - Professional Photo"/>
+<img src="./profile-photo.jpg" width="100%" alt="Sumit Kalaskar - Professional Photo"/>
 
 <br/><br/>
 
