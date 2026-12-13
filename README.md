@@ -223,7 +223,7 @@ June 2025 – August 2025 | 3 Months
 
 <!-- PROJECTS -->
 
-<h2 align="center">07. Featured Projects</h2>
+<h2 align="center">07. Projects</h2>
 
 <p align="center">
   <i>Projects currently under development.</i>
@@ -235,57 +235,19 @@ June 2025 – August 2025 | 3 Months
 
 ### Project 01
 
-**[PROJECT NAME]**
+### College Event Portal
 
-[Add a short description explaining what this application does and which problem it solves.]
+**Full-Stack Development**
 
-**Technology Stack**
+Development of a college event management platform, working across frontend and backend components.
 
-`Python` `JavaScript` `React`
+- Participated in full-stack application development.
+- Collaborated on frontend and backend implementation.
+- Worked with the team throughout the development process.
 
-**Status:** In Progress
+**Repository:** [College-Event-Portal](https://github.com/Aditya-Bhandari-tech/College-Event-Portal)
 
-[Repository link — add when available](https://github.com/devxsumit)
-
-</td>
-<td width="50%" valign="top">
-
-### Project 02
-
-**[PROJECT NAME]**
-
-[Describe the main functionality, implementation approach, and technical objectives.]
-
-**Technology Stack**
-
-`Node.js` `Express.js` `MongoDB`
-
-**Status:** In Progress
-
-[Repository link — add when available](https://github.com/devxsumit)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Project 03
-
-**[PROJECT NAME]**
-
-[Describe your project, its purpose, and the technologies involved.]
-
-**Technology Stack**
-
-`Python` `FastAPI` `PostgreSQL`
-
-**Status:** In Progress
-
-[Repository link — add when available](https://github.com/devxsumit)
-
-</td>
-<td width="50%" valign="middle" align="center">
+**Live Demo:** https://event-dun-sigma.vercel.app
 
 ### More From Me
 
