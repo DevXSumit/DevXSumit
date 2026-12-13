@@ -199,7 +199,7 @@ June 2025 – August 2025 | 3 Months
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devxsumit&bg_color=0D1117&color=C9D1D9&line=A970FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DevXSumit&theme=github_dark" alt="GitHub Contribution Graph"/>
 
 </div>
 
